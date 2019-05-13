@@ -25,6 +25,7 @@ If you hard reset the device via the reset button, it will copy a recovery parti
 6. Quickly enter the username "root"
 7. Enter the top command and wait until the ssh-key generation is done.
 8. Set your desired root password
+9. You are in ;)
 
 # Enable SSH
 ## Description
@@ -34,4 +35,4 @@ On earlier version, there was no firewall (iptables) used on the device. A newer
 2. Search for "# allow ssh only if password is not set (sic!)"
 3. Comment out the if statement, so it is added to the configuration.
 4. Run the firewall script
-
+5. SSH should be accessable now
