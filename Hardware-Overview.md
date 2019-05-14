@@ -1,4 +1,3 @@
-# Welcome to the gateway-19000 wiki!
 # Chips
 ## Main (middle)
 ### Atmel AT91SAM9625 MPU
