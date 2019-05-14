@@ -4,11 +4,13 @@ You may have to wait a while, until the gateway is connected with the gardena/hu
 
 # Install tcpdump
 To install tcpdump on the gateway just install it from the package repository.
+
 `opkg install tcpdump`
 
 # Send tcpdump to wireshark
 ## Linux
 192.168.1.6 is the gateway ip. Don't forget to login.
+
 `ssh root@192.168.1.6 "/usr/sbin/tcpdump -i vpn0 -U -w - " | wireshark -i - -k`
 
 ## Windows
