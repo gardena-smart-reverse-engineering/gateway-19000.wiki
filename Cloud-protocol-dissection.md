@@ -93,15 +93,20 @@ The id will be the same as in the request.
 ```
 # Network
 Type: Network_POST
+
 Path: /network/
+
 ```
 <?xml version="1.0"?>
 <network xmlns="urn:seluxit:xml:bastard:network-1.0" id="13371337-1337-1337-1337-133713371337" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:seluxit:xml:bastard:network-1.0 network.xsd" />
 ```
 # Device Catalog
 Type: POST-DEVICE
+
 Path: /network/[gateway-id]/device/
+
 Device-Id: 13371337-1337-1337-1337-133713371338
+
 ```
 <device xmlns="urn:seluxit:xml:bastard:device-1.0" id="13371337-1337-1337-1337-133713371338" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:seluxit:xml:bastard:device-1.0 device.xsd">
     <name>Husqvarna Automower</name>
@@ -122,8 +127,11 @@ Device-Id: 13371337-1337-1337-1337-133713371338
 ```
 # Service Catalog
 Type: POST-SERVICE
+
 Path: /network/[gateway-id]/device/[device-id]/service/
+
 Service-Id: 13371337-1337-1337-1337-133713371339
+
 ```
 <service xmlns="urn:seluxit:xml:bastard:service-1.0" id="13371337-1337-1337-1337-133713371339" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:seluxit:xml:bastard:service-1.0 service.xsd">
     <name>charging_cycles</name>
@@ -141,7 +149,9 @@ Service-Id: 13371337-1337-1337-1337-133713371339
 ```
 # Service Value
 Type: POST-VALUE
+
 Path: /network/[gateway-id]/device/[device-id]/service/[service-id]/value/
+
 ```
 <value xmlns="urn:seluxit:xml:bastard:value-1.0" id="13371337-1337-1337-1337-133713371339" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:seluxit:xml:bastard:value-1.0 value.xsd">
     <type>Report</type>
@@ -151,8 +161,11 @@ Path: /network/[gateway-id]/device/[device-id]/service/[service-id]/value/
 ```
 # Configuration
 Type: POST-CONFIGURATION
+
 Path: /network/[gateway-id]/device/[device-id]/configuration/
+
 Cfg-Id: 13371337-1337-1337-1337-13371337133a
+
 ```
 <configuration xmlns="urn:seluxit:xml:bastard:configuration-1.0" id="13371337-1337-1337-1337-13371337133a" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:seluxit:xml:bastard:configuration-1.0 configuration.xsd">
     <status>active</status>
@@ -169,7 +182,9 @@ Cfg-Id: 13371337-1337-1337-1337-13371337133a
 ```
 # Partner
 Type: POST-PARTNER
+
 Path: /network/[gateway-id]/device/[device-id]/configuration/[cfg-id]/partner/
+
 ```
 <partner xmlns="urn:seluxit:xml:bastard:partner-1.0" id="261935d9-022d-4fb5-ae68-4736d217198f" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:seluxit:xml:bastard:partner-1.0 partner.xsd">
     <device_id>[device-id]</device_id>
@@ -177,45 +192,61 @@ Path: /network/[gateway-id]/device/[device-id]/configuration/[cfg-id]/partner/
 ```
 # Action
 Type: POST-ACTION
+
 Path: /network/[gateway-id]/device/[device-id]/configuration/[cfg-id]/action/
+
 Action-Id: 13371337-1337-1337-1337-13371337133b
+
 ```
 TDB
 ```
 # Calculation
 Type: POST-CALCULATION
+
 Path: /network/[gateway-id]/device/[device-id]/configuration/[cfg-id]/calculation/
+
 Timer-Id: 13371337-1337-1337-1337-13371337133c
+
 ```
 TBD
 ```
 # Timer
 Type: POST-TIMER
+
 Path: /network/[gateway-id]/device/[device-id]/configuration/[cfg-id]/timer/
+
 ```
 TBD
 ```
 # Statemachine
 Type: POST-STATEMACHINE
+
 Path: /network/[gateway-id]/device/[device-id]/configuration/[cfg-id]/statemachine/
+
 ```
 TBD
 ```
 # Gateway
 Type: POST-GATEWAY
+
 Path: /gateway/
+
 ```
 TBD
 ```
 # Status
 Type: POST-STATUS
+
 Path: /network/[gateway-id]/device/[device-id]/status
+
 ```
 TBD
 ```
 # Device
 Type: PUT-DEVICE
+
 Path: /network/[gateway-id]/device/[device-id]
+
 ```
 TBD
 ```
