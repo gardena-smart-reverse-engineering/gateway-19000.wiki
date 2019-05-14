@@ -2,10 +2,10 @@
 ## Hardware
 First of all you'll need to open the device. Therefore you have to remove the 4 feets on the bottom of the gateway that are glued over the screws (Torx T10). After that you can easily remove the top part and you will have access to the PCB.
 
-Between the WiFi-Module on the left and the main processor in the middle you can find the UART in following order (top to bottom)
-* GND
+Between the WiFi-Module on the right and the main processor in the middle you can find the UART in following order (top to bottom)
+* RX (Marked with 1 on the PCB)
 * TX
-* RX
+* GND
 
 Then attach you favorite serial-usb converter
 
