@@ -49,3 +49,64 @@ drwxr-xr-x    7 root     root             0 Jan 12 17:52 lib
 drwxr-xr-x    2 root     root             0 Jan 17 18:55 logs
 drwxr-xr-x    3 root     root             0 Jan  1  1970 xsd
 ```
+```
+ def initialize
+    if Tools::gateway?
+      # Setup default backend
+      @lookup = Hash.new()
+
+      @lookup['urn:seluxit:xml:bastard:gateway-1.0']     = GatewayBackend
+      @lookup['urn:seluxit:xml:bastard:wifinetwork-1.0'] = WifiBackend
+      @lookup['urn:seluxit:xml:bastard:session-1.0']     = SessionBackend
+      @lookup['urn:seluxit:xml:bastard:timezone-1.0']    = TimezoneBackend
+    else
+      # Setup default backend
+      @lookup = Hash.new(DocumentStore)
+
+      @lookup['urn:seluxit:xml:bastard:session-1.0']    = SessionBackend
+      @lookup['urn:seluxit:xml:bastard:register-1.0']   = RegisterBackend
+      @lookup['urn:seluxit:xml:bastard:user-1.0']       = UserBackend
+      @lookup['urn:seluxit:xml:bastard:acl-1.0']        = AclBackend
+      @lookup['urn:seluxit:xml:bastard:permission-1.0'] = PermissionBackend
+
+      @lookup['urn:seluxit:xml:bastard:gateway-1.0']      = GatewayBackend
+      @lookup['urn:seluxit:xml:bastard:wifinetwork-1.0']  = WifinetworkBackend
+      @lookup['urn:seluxit:xml:bastard:timezone-1.0']     = TimezoneBackend
+
+      @lookup['urn:seluxit:xml:bastard:network-1.0']  = NetworkBackend
+      @lookup['urn:seluxit:xml:bastard:device-1.0']   = DeviceBackend
+      @lookup['urn:seluxit:xml:bastard:status-1.0']   = StatusBackend
+      @lookup['urn:seluxit:xml:bastard:service-1.0']  = ServiceBackend
+      @lookup['urn:seluxit:xml:bastard:value-1.0']    = ValueBackend
+      @lookup['urn:seluxit:xml:bastard:log-1.0']      = LogBackend
+
+      @lookup['urn:seluxit:xml:bastard:network-1.1']  = NetworkBackend
+      @lookup['urn:seluxit:xml:bastard:device-1.1']   = DeviceBackend
+      @lookup['urn:seluxit:xml:bastard:value-1.1']    = Value11Backend
+      @lookup['urn:seluxit:xml:bastard:state-1.1']    = StateBackend
+
+      @lookup['urn:seluxit:xml:bastard:configuration-1.0']   = ConfigurationBackend
+      @lookup['urn:seluxit:xml:bastard:action-1.0']          = ConfigurationItemBackend
+      @lookup['urn:seluxit:xml:bastard:partner-1.0']         = ConfigurationItemBackend
+      @lookup['urn:seluxit:xml:bastard:calendar-1.0']        = ConfigurationItemBackend
+      @lookup['urn:seluxit:xml:bastard:calculation-1.0']     = ConfigurationItemBackend
+      @lookup['urn:seluxit:xml:bastard:timer-1.0']           = ConfigurationItemBackend
+      @lookup['urn:seluxit:xml:bastard:statemachine-1.0']    = ConfigurationItemBackend
+      @lookup['urn:seluxit:xml:bastard:virtualservice-1.0']  = ConfigurationItemBackend
+      @lookup['urn:seluxit:xml:bastard:virtualvalue-1.0']    = ConfigurationItemBackend
+
+      @lookup['urn:seluxit:xml:bastard:ifttt-1.0']         = IftttBackend
+      @lookup['urn:seluxit:xml:bastard:application-1.0']   = ApplicationBackend
+      @lookup['urn:seluxit:xml:bastard:file-1.0']          = FileBackend
+      @lookup['urn:seluxit:xml:bastard:search-1.0']        = SearchBackend
+      @lookup['urn:seluxit:xml:bastard:virtualuser-1.0']   = VirtualuserBackend
+
+      #@lookup['urn:seluxit:xml:bastard:location-1.0'] = LocationBackend
+      #@lookup['urn:seluxit:xml:bastard:location-1.0'] = MetaV2LocationBackend
+      #@lookup['urn:seluxit:xml:bastard:network-1.0']  = MetaV2NetworkBackend
+      #@lookup['urn:seluxit:xml:bastard:device-1.0']   = MetaV2NetworkBackend
+      #@lookup['urn:seluxit:xml:bastard:service-1.0']  = MetaV2NetworkBackend
+      #@lookup['urn:seluxit:xml:bastard:value-1.0']    = MetaV2NetworkBackend
+    end
+  end
+```
