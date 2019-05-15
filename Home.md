@@ -35,3 +35,17 @@ drwx------    2 root     root             0 Jan 11 14:17 scripts
 drwxr-xr-x    7 root     root             0 Jan 11 14:52 web
 -rwx------    1 root     root          6921 Jan  9 13:42 xt_conntrack.ko
 ```
+
+# Local Webinterface
+The local webinterface is written in ruby with a lib called thin. Its implementation lays in "/usr/lib/seluxit/rest_service". 
+The basic interface seems to be implemented for the local access to the gateways webinterface with just some configuration options. But there seems to be a switch to use it as webfronted like smart.gardena.com. The problem is, that the implementation is missing. So we may need to write it again...
+
+```
+-rw-r--r--    1 root     root          2025 Nov 16 17:55 Rakefile
+-rw-r--r--    1 root     root          9047 Nov 16 17:55 backend.rb
+drwxr-xr-x    3 root     root             0 Nov 16 17:55 backends
+drwxr-xr-x    2 root     root             0 Jan 12 17:52 config
+drwxr-xr-x    7 root     root             0 Jan 12 17:52 lib
+drwxr-xr-x    2 root     root             0 Jan 17 18:55 logs
+drwxr-xr-x    3 root     root             0 Jan  1  1970 xsd
+```
