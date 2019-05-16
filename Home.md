@@ -3,7 +3,7 @@ The gateway connects to its devices via the [Lemonbeat](https://www.lemonbeat.co
 It is a fat binary "/usr/bin/lemonbeat".
 # Seluxit
 [Seluxit](https://www.seluxit.com/) is the cloud solution used for the gateway. It allows the access to the gateway via app or web.
-There are some files on the gateway in the directory "/usr/lib/seluxit"
+There are some files on the gateway in the directory "/usr/lib/seluxit/"
 ```
 -rw-r--r--    1 root     root        646383 Jan 14 16:13 8192cu.ko
 -rw-r--r--    1 root     root           390 Jan  1  1970 authorized_keys
@@ -21,7 +21,7 @@ drwxr-xr-x    7 root     root             0 Jan 11 14:52 web
 
 
 # Shadoway
-Shadoway connects the lemonbeat world with the Seluxit cloud. You will find some files in "/usr/lib/shadoway/". In earlier versions the Shadoway binary was seperate from the Lemonbeat one. No its combined into one binary.
+Shadoway connects the lemonbeat world with the Seluxit cloud. You will find some files in "/usr/lib/shadoway/". In earlier versions the Shadoway binary was seperate from the Lemonbeat binary. Now its combined into a single one.
 ```
 -rw-r--r--    1 root     root          7710 Feb 11 18:09 errors.log
 -rw-r--r--    1 root     root        219283 Feb 11 19:48 infos.log
