@@ -39,6 +39,7 @@ drwxr-xr-x    7 root     root             0 Jan 11 14:52 web
 # Local Webinterface
 The local webinterface is written in ruby with a lib called thin. Its implementation lays in "/usr/lib/seluxit/rest_service". 
 The basic interface seems to be implemented for the local access to the gateways webinterface with just some configuration options. But there seems to be a switch to use it as webfronted like smart.gardena.com. The problem is, that the implementation is missing. So we may need to write it again...
+We may retrieve the xsds from [Seluxit Restapi Doc](https://restapi.iot.seluxit.com/html/iot/doc_introduction.html).
 
 ```
 -rw-r--r--    1 root     root          2025 Nov 16 17:55 Rakefile
