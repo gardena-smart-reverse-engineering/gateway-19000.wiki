@@ -1,23 +1,6 @@
 # Lemonbeat
 The gateway connects to its devices via the [Lemonbeat](https://www.lemonbeat.com/) RF protocol.
 It is a fat binary "/usr/bin/lemonbeat".
-
-# Shadoway
-Shadoway connects the lemonbeat world with the Seluxit cloud. You will find some files in "/usr/lib/shadoway"
-```
--rw-r--r--    1 root     root          7710 Feb 11 18:09 errors.log
--rw-r--r--    1 root     root        219283 Feb 11 19:48 infos.log
--rw-r--r--    1 root     root       1000119 Feb 11 20:39 infos.log.1
--rwxr-xr-x    1 root     root          2182 Feb  6 12:39 logger.conf
-drwxr-xr-x    2 root     root             0 Feb 11 15:50 lua
--rw-r--r--    1 root     root             0 Feb 11 15:54 proxy_errors.log
--rw-r--r--    1 root     root        564375 Feb 11 19:46 proxy_infos.log
--rw-r--r--    1 root     root       1046363 Feb 11 18:47 proxy_infos.log.1
--rw-r--r--    1 root     root          1241 Feb 11 18:09 proxy_warnings.log
--rwxr-xr-x    1 root     root          1568 Feb 11 15:54 shadoway.conf
--rw-r--r--    1 root     root         19871 Feb 11 19:35 warnings.log
-drwxr-xr-x    5 root     root             0 Feb 11 20:04 work
-```
 # Seluxit
 [Seluxit](https://www.seluxit.com/) is the cloud solution used for the gateway. It allows the access to the gateway via app or web.
 There are some files on the gateway in the directory "/usr/lib/seluxit"
@@ -36,6 +19,23 @@ drwxr-xr-x    7 root     root             0 Jan 11 14:52 web
 -rwx------    1 root     root          6921 Jan  9 13:42 xt_conntrack.ko
 ```
 
+
+# Shadoway
+Shadoway connects the lemonbeat world with the Seluxit cloud. You will find some files in "/usr/lib/shadoway/". In earlier versions the Shadoway binary was seperate from the Lemonbeat one. No its combined into one binary.
+```
+-rw-r--r--    1 root     root          7710 Feb 11 18:09 errors.log
+-rw-r--r--    1 root     root        219283 Feb 11 19:48 infos.log
+-rw-r--r--    1 root     root       1000119 Feb 11 20:39 infos.log.1
+-rwxr-xr-x    1 root     root          2182 Feb  6 12:39 logger.conf
+drwxr-xr-x    2 root     root             0 Feb 11 15:50 lua
+-rw-r--r--    1 root     root             0 Feb 11 15:54 proxy_errors.log
+-rw-r--r--    1 root     root        564375 Feb 11 19:46 proxy_infos.log
+-rw-r--r--    1 root     root       1046363 Feb 11 18:47 proxy_infos.log.1
+-rw-r--r--    1 root     root          1241 Feb 11 18:09 proxy_warnings.log
+-rwxr-xr-x    1 root     root          1568 Feb 11 15:54 shadoway.conf
+-rw-r--r--    1 root     root         19871 Feb 11 19:35 warnings.log
+drwxr-xr-x    5 root     root             0 Feb 11 20:04 work
+```
 # Local Webinterface
 The local webinterface is written in ruby with a lib called thin. Its implementation lays in "/usr/lib/seluxit/rest_service". 
 The basic interface seems to be implemented for the local access to the gateways webinterface with just some configuration options. But there seems to be a switch to use it as webfronted like smart.gardena.com. The problem is, that the implementation is missing. So we may need to write it again...
