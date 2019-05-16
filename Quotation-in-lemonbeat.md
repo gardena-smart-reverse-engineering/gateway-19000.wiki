@@ -1,4 +1,5 @@
-I have found several quotations in the lemonbeat fat binary
+I have found several quotations in the lemonbeat fat binary.
+Source seems to be that list https://github.com/ZeroEpoch1969/RubyRoseBot/blob/master/utils/fun/fortunes.py
 
 # Quotations
 '... the educated person is not the person who can answer the questions, but the person who can question the answers.' ― Theodore Schick Jr., in The_Skeptical_Inquirer, March/April, 1997
