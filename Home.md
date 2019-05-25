@@ -22,6 +22,7 @@ drwxr-xr-x    7 root     root             0 Jan 11 14:52 web
 
 # Shadoway
 Shadoway connects the lemonbeat world with the Seluxit cloud. You will find some files in "/usr/lib/shadoway/". In earlier versions the Shadoway binary was seperate from the Lemonbeat binary. Now its combined into a single one.
+By changing its configuration (shadoway.conf) to a different server you may reroute the data to your [own server](https://github.com/gardena-smart-reverse-engineering/deGardenServer/tree/develop) instead of the gardena cloud. 
 ```
 -rw-r--r--    1 root     root          7710 Feb 11 18:09 errors.log
 -rw-r--r--    1 root     root        219283 Feb 11 19:48 infos.log
