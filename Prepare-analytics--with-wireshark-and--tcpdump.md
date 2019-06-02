@@ -1,5 +1,5 @@
 # Prerequisiton
-Please root and enable ssh on your device, see [Root Tutorial](https://github.com/gardena-smart-reverse-engineering/gateway-19000/wiki/Rooting-the-Gardena-Smart-Gateway-19000]).
+Please root and enable ssh on your device, see [Root Tutorial](https://github.com/gardena-smart-reverse-engineering/gateway-19000/wiki/Rooting-the-Gardena-Smart-Gateway-19000).
 You may have to wait a while, until the gateway is connected with the gardena/husqvana vpn. Just check for the vpn via
 
 `ip addr`
