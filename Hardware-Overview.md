@@ -1,4 +1,4 @@
-# Chips
+# Chips (Revision 1)
 ## Main (middle)
 ### Atmel AT91SAM9625 MPU
 [Documentation](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel_11053_32-bit-ARM-926EJ-S-Microcontroller_SAM9G35_Datasheet.pdf)
@@ -12,3 +12,5 @@
 ## WiFi (right)
 ### Realtek RTL8188CUS USB WiFi 802.11bgn
 [Documentation](http://moveontechnology.com/hugoenchina/wp-content/uploads/2012/11/RTL8188CUS_DATASHEET.pdf)
+
+# Chips (Revision 2)
