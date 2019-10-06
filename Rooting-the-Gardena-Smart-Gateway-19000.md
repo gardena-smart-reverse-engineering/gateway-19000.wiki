@@ -1,4 +1,7 @@
 # Prepare
+## Foreword
+Be sure you got a device from the first revision. It has got additional antenna connectors on the backside and 3 modules on the main circuit board. The newer revision hasn't got the antenna connectors, only 2 modules and a shielded cpu/wifi module.
+
 ## Hardware
 First of all you'll need to open the device. Therefore you have to remove the 4 feets on the bottom of the gateway that are glued over the screws (Torx T10). After that you can easily remove the top part and you will have access to the PCB.
 
