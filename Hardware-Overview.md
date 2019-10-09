@@ -26,3 +26,6 @@ Only has 2 modules, one is shielded. Also the antenna connectors where removed
 ### FP1849 5F1G04IUBY1G HEB348
 
 ### XMC QH64AHIG Flash (Backside)
+## RF (left)
+### SiM3U167-B-GQ
+[Documentation](https://www.silabs.com/documents/public/data-sheets/SiM3U167-B-GDI.pdf)
