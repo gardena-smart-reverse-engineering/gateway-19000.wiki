@@ -42,30 +42,22 @@ On earlier version, there was no firewall (iptables) used on the device. A newer
 
 # Afterword
 ## UART Message / MOTD v3.3.1
-> +------------------------------------------------------------------------+`
-> | Dear customer                                                          |`
-> |                                                                        |`
-> | You can login to your GARDENA smart Gateway with user 'root' without a |`
-> | password. Please understand that by doing so, you will void your       |`
-> | warranty. If anything breaks, you can try to do a factory reset (hold  |`
-> | the reset button while powering on the gateway); however if that does  |`
-> | not resolve the problem, customer support will not be able to help.    |`
-> | Please refrain from contacting customer support as this will cause us  |`
-> | to lock down future devices in the long run. For questions regarding   |`
-> | open source, please contact smart.open.source@husqvarnagroup.com.      |`
-> +------------------------------------------------------------------------+`
->
+> Dear customer
+> You can login to your GARDENA smart Gateway with user 'root' without a password. Please understand that by doing so, you will void your warranty. If anything breaks, you can try to do a factory reset (hold the reset button while powering on the gateway); however if that does not resolve the problem, customer support will not be able to help. Please refrain from contacting customer support as this will cause us to lock down future devices in the long run. For questions regarding open source, please contact smart.open.source@husqvarnagroup.com.
+
 > GARDENA smart Gateway 3.3.1 GARDENA- ttyS0
 >
 > GARDENA- login: root
+
 > You can find the open source parts of the software for this product on GitHub [1] (this does not include the proprietary packages, which are needed to operate the gateway in the GARDENA smart system).
->
+
 > Please be aware that any modification to your gateway, in particular a modification of U-Boot, may permanently brick your device and is not covered by warranty.
->
+
 > Happy hacking!
->
+
 > P.S. Interested in tinkering with GARDENA products full-time? Get in touch with us at jobs@hqv.ch to find out about currently open developer positions!
 
 ## Backdoor in 3.3.1
 In ~/.ssh/authorized_keys there is a ssh-key preinstalled by gardena. This way anyone with the fitting private key may access your device from your network.
-`ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDto4kXIu0H7fikMFzdeWIHLeXsUHXGo78KlKS7vsJtdmB9mtgcCxhqCwwVXwzGvqAB6bID63fw0YbLREBFbxbIfDMUmAjcJg/yrR0TAeDdHFrjkx/Pxfa7YCTwZMd7qXDEMQ4RX0AJlAPa9Cj366mgM50srED5uvej9V/TRhWGq1TW4YMXghiGWR2MPJXh9BkkPdHUQVEQFi5DVVNKPZ+4JANc+2kmAbPl5vpVIqRUjG1Oc9/ly3/5rrljo9o9ZbqjJnPR40FOzYiItxAq9nCJu40vmCLHeucxvUAwqOn9G1jSRvsZpwdAOchaJ7CjqhxzubCOgzBD3R4mBBbBcXjD 2018-09-10-low-cost-gateway-prod`
+
+>ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDto4kXIu0H7fikMFzdeWIHLeXsUHXGo78KlKS7vsJtdmB9mtgcCxhqCwwVXwzGvqAB6bID63fw0YbLREBFbxbIfDMUmAjcJg/yrR0TAeDdHFrjkx/Pxfa7YCTwZMd7qXDEMQ4RX0AJlAPa9Cj366mgM50srED5uvej9V/TRhWGq1TW4YMXghiGWR2MPJXh9BkkPdHUQVEQFi5DVVNKPZ+4JANc+2kmAbPl5vpVIqRUjG1Oc9/ly3/5rrljo9o9ZbqjJnPR40FOzYiItxAq9nCJu40vmCLHeucxvUAwqOn9G1jSRvsZpwdAOchaJ7CjqhxzubCOgzBD3R4mBBbBcXjD 2018-09-10-low-cost-gateway-prod
