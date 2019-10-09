@@ -1,4 +1,4 @@
-# Chips (Revision 1)
+# PCB Chips(Revision 1)
 ## Foreword
 Has got 3 Modules on the PCB. Identified by the additional antenna connectors.
 ## Main (middle)
@@ -15,8 +15,14 @@ Has got 3 Modules on the PCB. Identified by the additional antenna connectors.
 ### Realtek RTL8188CUS USB WiFi 802.11bgn
 [Documentation](http://moveontechnology.com/hugoenchina/wp-content/uploads/2012/11/RTL8188CUS_DATASHEET.pdf)
 
-# Chips (Revision 2)
+# PCB Chips (Revision 2)
 ## Foreword
 Only has 2 modules, one is shielded. Also the antenna connectors where removed
 ## Main
-### XMC QH64AHIG Flash
+### Zentel A3R1GE40JBF
+[Documentation](http://zentel-europe.com/datasheets/A3R1GE340JBF-v.1.1.pdf)
+### Mediatek MT7688AN
+[Documentation](http://labs.mediatek.com/en/download/50WkbgbH)
+### Another chip
+[Documentation]()
+### XMC QH64AHIG Flash (Backside)
