@@ -23,6 +23,6 @@ Only has 2 modules, one is shielded. Also the antenna connectors where removed
 [Documentation](http://zentel-europe.com/datasheets/A3R1GE340JBF-v.1.1.pdf)
 ### Mediatek MT7688AN
 [Documentation](http://labs.mediatek.com/en/download/50WkbgbH)
-### Another chip
-[Documentation]()
+### FP1849 5F1G04IUBY1G HEB348
+
 ### XMC QH64AHIG Flash (Backside)
