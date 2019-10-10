@@ -32,15 +32,13 @@ If you hard reset the device via the reset button, it will copy a recovery parti
 
 # Enable SSH
 ## Description
-On earlier version, there was no firewall (iptables) used on the device. A newer update installed it and blocked ssh access. If you want to reconfigure it, you can fix it yourself within ip tables or you can edit the "/usr/lib/seluxit/scripts/firewall" script and run it after modifing it. In version 1.7.1 doesn't exist anymore but ssh is disabled. 
-## Process disable Firewall
+On earlier version, there was no firewall (iptables) used on the device. A newer update installed it and blocked ssh access. If you want to reconfigure it, you can fix it yourself within ip tables or you can edit the "/usr/lib/seluxit/scripts/firewall" script and run it after modifing it. In version 1.7.1 doesn't exist anymore, so any need to disable the firewall.
+## Process disable firewall
 1. Open "/usr/lib/seluxit/scripts/firewall" with vi
 2. Search for "# allow ssh only if password is not set (sic!)"
 3. Comment out the if statement, so it is added to the configuration.
 4. Run the firewall script
 5. SSH should be accessable now
-
-## Process enable ssh
 
 # Afterword
 ## UART Message / MOTD v3.3.1
