@@ -32,13 +32,15 @@ If you hard reset the device via the reset button, it will copy a recovery parti
 
 # Enable SSH
 ## Description
-On earlier version, there was no firewall (iptables) used on the device. A newer update installed it and blocked ssh access. If you want to reconfigure it, you can fix it yourself within ip tables or you can edit the "/usr/lib/seluxit/scripts/firewall" script and run it after modifing it.
-## Process
+On earlier version, there was no firewall (iptables) used on the device. A newer update installed it and blocked ssh access. If you want to reconfigure it, you can fix it yourself within ip tables or you can edit the "/usr/lib/seluxit/scripts/firewall" script and run it after modifing it. In version 1.7.1 doesn't exist anymore but ssh is disabled. 
+## Process disable Firewall
 1. Open "/usr/lib/seluxit/scripts/firewall" with vi
 2. Search for "# allow ssh only if password is not set (sic!)"
 3. Comment out the if statement, so it is added to the configuration.
 4. Run the firewall script
 5. SSH should be accessable now
+
+## Process enable ssh
 
 # Afterword
 ## UART Message / MOTD v3.3.1
@@ -58,15 +60,12 @@ On earlier version, there was no firewall (iptables) used on the device. A newer
 > P.S. Interested in tinkering with GARDENA products full-time? Get in touch with us at jobs@hqv.ch to find out about currently open developer positions!
 
 ## SSH Backdoor
+SSH is **NOT** blocked by a firewall.
 
 In ~/.ssh/authorized_keys there is a ssh-key preinstalled by gardena. This way anyone with the fitting private key may access your device from your network or over the established VPN to Gardena. 
 
-### 1.7.1 (19000)
-In this version ssh is blocked by a firewall. So it may not be usable.
-
+### shell 1.7.1 / webinterface 1.1.9 (19000)
 >ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCbVpMgAHfgDGaAelLCSCXk12xdH+o+DBn7jWGVRMuw0BgylnUKNYqC8Tlsks5YjrT1XF/+4prNw451fo34irleEnde60L1b8gXH9x0CmeqIUIUGLcPYq2Xsx6E4j8Gon0LO9GUrIHaSVUU+HpEtRwnelLDIGe7350HUg4/ZvNmQdcyWcgNz1sqURa+z8YYn2sy1BPihc8LKG1Z6IQQ1FZvVEyrjhZFVo0ZkWuzl1+Xusyvwjrz5Kp+SCmx9WPuigRy3JSukYoeYnRBnEw3LJwm1UJ/ZWNshsNsD+GCRXCGJ9a5dw2OS53Q1nb5JpPtb2KMPOlfdJyb3XRs5vSFtFm1 root@vpn
 
-### 3.3.1 (19005)
-In this version ssh is **NOT** blocked by a firewall.
-
+### shell 3.3.1 /  (19005)
 >ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDto4kXIu0H7fikMFzdeWIHLeXsUHXGo78KlKS7vsJtdmB9mtgcCxhqCwwVXwzGvqAB6bID63fw0YbLREBFbxbIfDMUmAjcJg/yrR0TAeDdHFrjkx/Pxfa7YCTwZMd7qXDEMQ4RX0AJlAPa9Cj366mgM50srED5uvej9V/TRhWGq1TW4YMXghiGWR2MPJXh9BkkPdHUQVEQFi5DVVNKPZ+4JANc+2kmAbPl5vpVIqRUjG1Oc9/ly3/5rrljo9o9ZbqjJnPR40FOzYiItxAq9nCJu40vmCLHeucxvUAwqOn9G1jSRvsZpwdAOchaJ7CjqhxzubCOgzBD3R4mBBbBcXjD 2018-09-10-low-cost-gateway-prod
