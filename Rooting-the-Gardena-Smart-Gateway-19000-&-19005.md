@@ -1,6 +1,6 @@
 # Prepare
 ## Foreword
-Depending on the software stage of the gateway, there is no password for the UART root user at all. But you will have to get in via UART, because ssh is disabled or set to key login only.
+Depending on the software stage of the gateway, there is no password for the UART root user at all. But you will have to get in via UART, because ssh is disabled or set to key login only. Currently you need to root the 19000 gateway, the 19005 is already prerooted by factory.
 
 ## Hardware
 First of all you'll need to open the device. Therefore you have to remove the 4 feets on the bottom of the gateway that are glued over the screws (Torx T10). After that you can easily remove the top part and you will have access to the PCB.
